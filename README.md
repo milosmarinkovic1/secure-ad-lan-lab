@@ -2,7 +2,7 @@
 
 A hands-on network security lab built on a virtualised Windows domain. It shows how a small company network can be hardened with tools that ship with Windows Server, and how the result is verified by attacking it from Kali Linux.
 
-> University project for the course *Network Security (ZRM)*, Singidunum University, academic year 2026/2027.
+> University project for the course *Network Security (ZRM)*, Singidunum University, academic year 2026.
 
 ![Network topology](docs/images/network-topology.png)
 
